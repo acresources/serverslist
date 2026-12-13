@@ -611,4 +611,16 @@
     <status>Development</status>
     <website_url>https://asheron.soteriadynamics.com</website_url>
   </ServerItem>
+  <ServerItem>
+    <id>dfe7bef7-d7c1-478c-9e23-71d5b408f35e</id>
+    <name>Project ACX</name>
+    <description>Slow-roll end-of-retail PvE. Mostly vanilla with many quality-of-life adjustments. Thrown weapons and the Alchemist class reworked. No wipes: last wipe 2026-12-13.</description>
+    <emu>ACE</emu>
+    <server_host>46.110.144.141</server_host>
+    <server_port>9000</server_port>
+    <type>PvE</type>
+    <status>Development</status>
+    <website_url>https://detritus78.github.io/</website_url>
+    <discord_url>https://discord.gg/BNcZjwTHCM</discord_url>
+  </ServerItem>
 </ArrayOfServerItem>
