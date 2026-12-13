@@ -529,18 +529,6 @@
     <discord_url>https://discord.gg/YeX6mupcf</discord_url>
   </ServerItem>
   <ServerItem>
-    <id>cbdcb5fc-a9d7-46fb-bb65-6390c6247d55</id>
-    <name>Shadowgain</name>
-    <description>Usage-based progression: skills and attributes rise only through use, effectively unlimited but very slow to master.</description>
-    <emu>ACE</emu>
-    <server_host>shadowgain.com</server_host>
-    <server_port>9000</server_port>
-    <type>PvE</type>
-    <status>Experimental</status>
-    <website_url>https://shadowgain.com</website_url>
-    <discord_url>https://discord.gg/BmFZs6N97J</discord_url>
-  </ServerItem>
-  <ServerItem>
     <id>1f069f0d-1b2a-421b-a723-297486a82cd7</id>
     <name>DreamWeave</name>
     <description>PvE+PvP server pushing unmodified end-of-retail ToD to the limit. Web market, suit builder, battlegrounds, /mule vault system, features beyond any other server.</description>
