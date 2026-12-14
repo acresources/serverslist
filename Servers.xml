@@ -623,4 +623,16 @@
     <website_url>https://detritus78.github.io/</website_url>
     <discord_url>https://discord.gg/BNcZjwTHCM</discord_url>
   </ServerItem>
+  <ServerItem>
+    <id>31aa8290-493a-4134-aba2-ab4c4ccf0210</id>
+    <name>TheMatrix</name>
+    <description>High-XP PvE (5x XP and luminance). Instant starter setup, Portal Hub, account bank (/bank), Rare Token vendor, custom Matrix Hive Olthoi dungeon with a daily kill quest. Beta: new content added daily.</description>
+    <emu>ACE</emu>
+    <server_host>thematrixac.duckdns.org</server_host>
+    <server_port>9000</server_port>
+    <type>PvE</type>
+    <status>Development</status>
+    <website_url></website_url>
+    <discord_url></discord_url>
+  </ServerItem>
 </ArrayOfServerItem>
