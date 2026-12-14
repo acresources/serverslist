@@ -632,7 +632,7 @@
     <server_port>9000</server_port>
     <type>PvE</type>
     <status>Development</status>
-    <website_url></website_url>
+    <website_url>https://github.com/JonathonPunc/TheMatrix-AC</website_url>
     <discord_url></discord_url>
   </ServerItem>
 </ArrayOfServerItem>
