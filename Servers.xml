@@ -626,13 +626,13 @@
   <ServerItem>
     <id>31aa8290-493a-4134-aba2-ab4c4ccf0210</id>
     <name>TheMatrix</name>
-    <description>High-XP PvE (5x XP and luminance). Instant starter setup, Portal Hub, account bank (/bank), Rare Token vendor, custom Matrix Hive Olthoi dungeon with a daily kill quest. Beta: new content added daily.</description>
+    <description>High-XP PvE with PK Lite: 5x XP and luminance, 10x quest XP. New characters leave the Academy at level 75 with starter gear and 75 MMDs. Portal Hub with no level requirements, instant /marketplace, account bank (/bank), Rare Token vendor, tier 9 loot, 15 custom dungeons with daily kill quests (including an augmentation gem farm for new players), /enl up to 100 times. Free player tools: suit and weapon search, CTank stats HUD. Updated often.</description>
     <emu>ACE</emu>
     <server_host>thematrixac.duckdns.org</server_host>
     <server_port>9000</server_port>
     <type>PvE</type>
     <status>Development</status>
     <website_url>https://github.com/JonathonPunc/TheMatrix-AC</website_url>
-    <discord_url></discord_url>
+    <discord_url>https://discord.gg/xhgpY4Bfs</discord_url>
   </ServerItem>
 </ArrayOfServerItem>
