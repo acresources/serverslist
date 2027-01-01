@@ -635,4 +635,16 @@
     <website_url>https://jonathonpunc.github.io/TheMatrix-AC/</website_url>
     <discord_url>https://discord.gg/xhgpY4Bfs</discord_url>
   </ServerItem>
+  <ServerItem>
+    <id>31aa8290-493a-4134-aba2-ab4c4ccf0210</id>
+    <name>ValHeel</name>
+    <description>Custom Asheron's Call Server. Level 10,000 Max, with tons of progression. Custom classes/subclasses. Hours of custom quest line and side quests.</description>
+    <emu>ACE</emu>
+    <server_host>209.209.8.107</server_host>
+    <server_port>9000</server_port>
+    <type>PvE</type>
+    <status>Development</status>
+    <website_url>https://valheel.fandom.com/wiki/ValHeel_Asheron%27s_Call_Wiki</website_url>
+    <discord_url>https://discord.gg/kMjp5c7bcW</discord_url>
+  </ServerItem>
 </ArrayOfServerItem>
